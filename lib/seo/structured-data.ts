@@ -17,10 +17,8 @@ export function organizationJsonLd() {
     email: "hello@sharpsb2b.com",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "5830 2nd Street",
-      addressLocality: "Casper",
-      addressRegion: "WY",
-      postalCode: "82406",
+      addressLocality: "New York",
+      addressRegion: "NY",
       addressCountry: "US",
     },
     areaServed: ["IT", "EU", "US", "WW"],

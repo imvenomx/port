@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
-import { Mail, MapPin, Phone } from "lucide-react"
+import { Mail, MapPin } from "lucide-react"
 import { isLocale, localizedPath, locales } from "@/lib/i18n/config"
 import { getDictionary } from "@/lib/i18n/getDictionary"
 import { Navbar } from "@/components/navbar"
@@ -59,15 +59,9 @@ export default async function ContactPage({ params }: { params: Promise<Params> 
               href="mailto:hello@sharpsb2b.com"
             />
             <ChannelBlock
-              icon={<Phone size={18} strokeWidth={1.6} />}
-              label={dict.contact.channels.phone}
-              value="+39 02 0000 0000"
-              href="tel:+390200000000"
-            />
-            <ChannelBlock
               icon={<MapPin size={18} strokeWidth={1.6} />}
               label={dict.contact.channels.office}
-              value={locale === "it" ? "Milano, Italia" : "Milan, Italy"}
+              value={locale === "it" ? "New York, Stati Uniti" : "New York, United States"}
             />
 
             <div className="border-2 border-foreground bg-foreground text-background p-5 mt-2">
